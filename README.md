@@ -1,22 +1,22 @@
-# 🐛 VESPUCCI.RO — Bug Reports
+# 🐛 VESPUCCI.RO — Raportări de Probleme
 
-**Having issues on the server? You're in the right place.**
+**Ai întâmpinat o problemă pe server? Ai ajuns unde trebuie.**
 
-👉 [**Click here to submit a bug report**](../../issues/new?template=bug.yml)
-
----
-
-### How it works
-
-1. Click the button above
-2. Fill in the form — takes 30 seconds
-3. We'll review it and fix the issue
-
-### What to report
-- 🐛 **Bugs** — something not working right
-- 💡 **Suggestions** — ideas to improve the server
-- 🚫 **Player reports** — someone breaking rules
+👉 [**Click aici pentru a raporta o problemă**](../../issues/new?template=bug.yml)
 
 ---
 
-> You need a GitHub account (free, takes 30s to make). No coding knowledge required — just fill in the boxes.
+### Cum funcționează
+
+1. Apasă butonul de mai sus
+2. Completează formularul — durează 30 de secunde
+3. Noi o să verificăm și o să rezolvăm problema
+
+### Ce poți raporta
+- 🐛 **Bug-uri** — ceva ce nu funcționează cum trebuie
+- 💡 **Sugestii** — idei pentru a îmbunătăți serverul
+- 🚫 **Raportări jucători** — cineva care încalcă regulile
+
+---
+
+> Ai nevoie de un cont GitHub (gratuit, se face în 30 de secunde). Nu ai nevoie de cunoștințe tehnice — doar completează căsuțele.

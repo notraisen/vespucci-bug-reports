@@ -1,13 +1,13 @@
-name: Player Report
-description: Report another player for breaking rules
-title: "[Player Report] "
+name: Raportare Jucător
+description: Raportează un jucător care încalcă regulile
+title: "[Raportare Jucător] "
 labels: ["player-report"]
 body:
   - type: input
     id: reported-player
     attributes:
-      label: "Player you are reporting"
-      description: "Their in-game name or ID"
+      label: "Jucătorul pe care îl raportezi"
+      description: "Numele sau ID-ul lui din joc"
       placeholder: "John Doe (ID: 123)"
     validations:
       required: true
@@ -15,17 +15,17 @@ body:
   - type: textarea
     id: what-happened
     attributes:
-      label: "What happened?"
-      description: "Describe what they did and when"
-      placeholder: "This player was using cheats near the bank at around 8pm..."
+      label: "Ce s-a întâmplat?"
+      description: "Descrie ce a făcut și când"
+      placeholder: "Jucătorul folosea moduri lângă bancă în jurul orei 20..."
     validations:
       required: true
 
   - type: textarea
     id: proof
     attributes:
-      label: "Proof (required)"
-      description: "Paste links to screenshots or video evidence"
+      label: "Dovezi (obligatoriu)"
+      description: "Lipește link-uri către screenshot-uri sau video"
       placeholder: "https://youtube.com/..."
     validations:
       required: true
@@ -33,5 +33,5 @@ body:
   - type: input
     id: your-name
     attributes:
-      label: "Your in-game name"
+      label: "Numele tău din joc"
       placeholder: "Jane Doe"
