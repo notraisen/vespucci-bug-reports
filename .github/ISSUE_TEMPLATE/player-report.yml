@@ -1,0 +1,37 @@
+name: Player Report
+description: Report another player for breaking rules
+title: "[Player Report] "
+labels: ["player-report"]
+body:
+  - type: input
+    id: reported-player
+    attributes:
+      label: "Player you are reporting"
+      description: "Their in-game name or ID"
+      placeholder: "John Doe (ID: 123)"
+    validations:
+      required: true
+
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: "What happened?"
+      description: "Describe what they did and when"
+      placeholder: "This player was using cheats near the bank at around 8pm..."
+    validations:
+      required: true
+
+  - type: textarea
+    id: proof
+    attributes:
+      label: "Proof (required)"
+      description: "Paste links to screenshots or video evidence"
+      placeholder: "https://youtube.com/..."
+    validations:
+      required: true
+
+  - type: input
+    id: your-name
+    attributes:
+      label: "Your in-game name"
+      placeholder: "Jane Doe"

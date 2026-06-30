@@ -1,0 +1,36 @@
+name: Bug Report
+description: Report a bug you found on VESPUCCI.RO
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: "What happened?"
+      description: "Describe the bug — what went wrong?"
+      placeholder: "I tried to open my inventory but nothing happened..."
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: "What should have happened?"
+      description: "What did you expect to happen instead?"
+      placeholder: "The inventory should have opened and shown my items."
+    validations:
+      required: true
+
+  - type: textarea
+    id: proof
+    attributes:
+      label: "Screenshot or video link"
+      description: "Paste a link to a screenshot or video showing the bug (imgur, youtube, etc.)"
+      placeholder: "https://imgur.com/..."
+
+  - type: input
+    id: character-name
+    attributes:
+      label: "Your in-game name (optional)"
+      description: "So we can contact you if we need more info"
+      placeholder: "John Doe"
